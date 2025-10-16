@@ -1,0 +1,78 @@
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+header, footer {
+    background-color: #333;
+    padding: 1rem;
+}
+
+nav a, footer a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 1rem;
+}
+
+main {
+    background-color: #00ff00;
+    padding: 1rem;
+}
+
+h1, h2, h3, h4 {
+    color: #ff0;
+}
+
+.khaiwal {
+    background-color: #00f;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.khaiwal ul {
+    list-style: none;
+    padding: 0;
+}
+
+.khaiwal li {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+    border-bottom: 1px solid #fff;
+}
+
+.whatsapp {
+    background-color: #25D366;
+    color: #fff;
+    padding: 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.chart {
+    margin: 1rem 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #000;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 0.5rem;
+    background-color: #fff;
+}
+
+thead {
+    background-color: #333;
+    color: #fff;
+}
+
+thead th {
+    background-color: #333;
+    color: #fff;
+}
